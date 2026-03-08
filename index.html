@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mary Kathryn Chesebro | Recipes</title>
+  <meta name="description" content="Editorial recipe website for Mary Kathryn Chesebro" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div class="site-shell">
+    
+<header class="topbar">
+  <div class="container nav-wrap">
+    <a href="index.html" class="brand" aria-label="Mary Kathryn Chesebro Home">
+      <div class="brand-mark" aria-hidden="true">
+        <span class="mk">M<span class="k">K</span></span>
+        <span class="c">C</span>
+        <svg class="brand-swoosh" viewBox="0 0 120 40" aria-hidden="true" focusable="false">
+          <path d="M18 26 C30 8, 54 2, 72 19 S102 38, 114 28"></path>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <span class="brand-name">Mary Kathryn Chesebro</span>
+      </div>
+    </a>
+
+    <div class="nav-controls">
+      <nav class="desktop-nav" aria-label="Primary">
+        <a class="nav-link" href="index.html">Home</a>
+        <div class="dropdown" id="recipesDropdown">
+          <button class="dropdown-toggle" aria-expanded="false" aria-controls="recipesMenu">
+            Recipes <span class="chevron" aria-hidden="true"></span>
+          </button>
+          <div class="dropdown-menu" id="recipesMenu" role="menu">
+            <a class="dropdown-item" role="menuitem" href="recipes/dinner.html">Dinner</a>
+            <a class="dropdown-item" role="menuitem" href="recipes/dips.html">Dips</a>
+            <a class="dropdown-item" role="menuitem" href="recipes/drinks.html">Drinks</a>
+            <a class="dropdown-item" role="menuitem" href="recipes/desserts.html">Desserts</a>
+          </div>
+        </div>
+        <a class="nav-link" href="about.html">About</a>
+      </nav>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Open menu"><span></span></button>
+    </div>
+  </div>
+
+  <div class="container mobile-panel" id="mobilePanel">
+    <a class="mobile-link" href="index.html">Home</a>
+    <details class="mobile-recipes">
+      <summary>Recipes</summary>
+      <div class="mobile-sub-list">
+        <a class="mobile-sub-link" href="recipes/dinner.html">Dinner</a>
+        <a class="mobile-sub-link" href="recipes/dips.html">Dips</a>
+        <a class="mobile-sub-link" href="recipes/drinks.html">Drinks</a>
+        <a class="mobile-sub-link" href="recipes/desserts.html">Desserts</a>
+      </div>
+    </details>
+    <a class="mobile-link" href="about.html">About</a>
+  </div>
+</header>
+
+    <main>
+      
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Mary Kathryn Chesebro</span>
+      <h1>An editorial recipe library for dinners, desserts, drinks, and the details in between.</h1>
+      <p>
+        A quiet, elevated home for your recipe collection — designed to feel refined now and ready to grow into a fuller archive later.
+        As you add recipes, each category page can expand into its own curated list of linked individual recipe pages.
+      </p>
+    </div>
+    <aside class="hero-card">
+      <h2>Placeholder for now</h2>
+      <div class="line"></div>
+      <p>
+        The homepage is intentionally light, while the recipe pages already support individual entries, category landing pages, and responsive browsing across devices.
+      </p>
+    </aside>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <span class="eyebrow">Browse Categories</span>
+    <div class="category-grid">
+      
+    <a class="category-card" href="recipes/dinner.html">
+      <div>
+        <div class="kicker">Recipes</div>
+        <h3>Dinner</h3>
+        <p>Comforting mains, bowls, soups, and savory staples.</p>
+      </div>
+      <div class="recipe-card-footer">
+        <span>24 recipes</span>
+        <span>↗</span>
+      </div>
+    </a>
+    
+    <a class="category-card" href="recipes/dips.html">
+      <div>
+        <div class="kicker">Recipes</div>
+        <h3>Dips</h3>
+        <p>Party dips, snack boards, and easy shareable starters.</p>
+      </div>
+      <div class="recipe-card-footer">
+        <span>1 recipes</span>
+        <span>↗</span>
+      </div>
+    </a>
+    
+    <a class="category-card" href="recipes/drinks.html">
+      <div>
+        <div class="kicker">Recipes</div>
+        <h3>Drinks</h3>
+        <p>Cocktails, mocktails, and hosting-friendly pours.</p>
+      </div>
+      <div class="recipe-card-footer">
+        <span>0 recipes</span>
+        <span>↗</span>
+      </div>
+    </a>
+    
+    <a class="category-card" href="recipes/desserts.html">
+      <div>
+        <div class="kicker">Recipes</div>
+        <h3>Desserts</h3>
+        <p>Sweet recipes, bars, cakes, and nostalgic treats.</p>
+      </div>
+      <div class="recipe-card-footer">
+        <span>2 recipes</span>
+        <span>↗</span>
+      </div>
+    </a>
+    
+    </div>
+
+    <div class="placeholder-grid">
+      <div class="placeholder-card">
+        <div class="placeholder-label">Homepage placeholder</div>
+        <h3>Keep it relatively empty for now</h3>
+        <p>
+          This layout leaves plenty of breathing room while still feeling intentional and branded.
+        </p>
+      </div>
+      <div class="placeholder-card">
+        <div class="placeholder-label">Future section</div>
+        <h3>Featured recipe or editor's note</h3>
+        <p>
+          Later, this could become a featured post area, a short welcome note, a seasonal collection, or a simple list of your newest additions.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>Mary Kathryn Chesebro</div>
+        <div>Editorial recipe index • built for responsive screens</div>
+      </div>
+    </footer>
+  </div>
+  <script src="assets/script.js"></script>
+</body>
+</html>
